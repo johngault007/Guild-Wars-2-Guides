@@ -1,5 +1,3 @@
-# Wintersday FAQ
-
 ## Karma Farming
 
 ### What are the most efficient ways to farm Karma during Wintersday?
