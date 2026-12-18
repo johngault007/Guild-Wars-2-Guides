@@ -122,8 +122,9 @@ seasonal job.
 - [Tixx's Infinirarium](https://wiki.guildwars2.com/wiki/Tixx%27s_Infinirarium)
 - [Toypocalypse](https://wiki.guildwars2.com/wiki/Toypocalypse)
 
-### 2026 Bonus Method: Monument Seeker Boost (Unverified)
+### 2026 Bonus Method: Monument Seeker Boost ($\color{red}{\text{Unverified}}$)
 
+> [!CAUTION]
 > **Verification status:** Community-reported; pending independent in-game testing.
 > This method is not included in the unmodified base Karma calculations above.
 
@@ -174,6 +175,11 @@ Travel and loading time are additional to the original rotation estimates.
   during map transitions.
 - Expected value of one mote with only Monument Seeker Boost: 7,500 Karma.
 - Update this section and the projections once the results are verified.
+
+> [!IMPORTANT]
+> **Call for Contributors**
+>
+> If you test this, please send any analysis or info to `sticky_jesus` in the Guardians of Magic Guild Discord page. Either tag me or send me a DM with the info. Also provide either your Discord or in-game ID for credit if you wish to be listed as a contributor.
 
 #### References
 
